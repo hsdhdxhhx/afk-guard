@@ -1,0 +1,27 @@
+name: AFKGuard
+version: '${version}'
+main: io.github.hsdhdxhhx.afkguard.AFKGuardPlugin
+api-version: '1.21'
+description: Tracks player inactivity, broadcasts AFK status, protects AFK players, and optionally kicks idle players.
+author: hsdhdxhhx
+
+commands:
+  afk:
+    description: Toggle your AFK status.
+    usage: /afk
+    permission: afkguard.afk
+  afkguard:
+    description: Admin commands for AFKGuard.
+    usage: /afkguard reload
+    permission: afkguard.admin
+
+permissions:
+  afkguard.afk:
+    description: Allows players to manually toggle AFK status with /afk.
+    default: true
+  afkguard.admin:
+    description: Allows reloading the AFKGuard configuration.
+    default: op
+  afkguard.bypass.kick:
+    description: Prevents being kicked for being AFK.
+    default: op
